@@ -1,0 +1,66 @@
+{
+  "models": {
+    "encoder": {
+      "parts": [
+        {
+          "file": "encoder.onnx.part0",
+          "bytes": 47185920,
+          "sha256": "514b778c1884fe71cd131924f03cd8fe3be52e60ddaa4aec2892e73be1382b7b"
+        },
+        {
+          "file": "encoder.onnx.part1",
+          "bytes": 47185920,
+          "sha256": "7991dcfded72bc45e4012d5bac1e7a0b76c612ad7bd0e919a23738fffa838a30"
+        },
+        {
+          "file": "encoder.onnx.part2",
+          "bytes": 47185920,
+          "sha256": "1c83173653c8a38a1737a06d8810149d9f7095586024252b2595b2d12855de0d"
+        },
+        {
+          "file": "encoder.onnx.part3",
+          "bytes": 47185920,
+          "sha256": "39a98dd5f32735ce44bfc5b05137931ee1caf9b3e21aa17fa55c5a955e4d8614"
+        },
+        {
+          "file": "encoder.onnx.part4",
+          "bytes": 374389,
+          "sha256": "5efab0a46d79c9166366ed4ea4451b676071355dbcebb1ea63d25bb23c7f9656"
+        }
+      ],
+      "bytes": 189118069
+    },
+    "reference": {
+      "parts": [
+        {
+          "file": "reference.onnx",
+          "bytes": 2219941,
+          "sha256": "ce0305708ba9f57def4b7c736d8a20e09e0f77d842d1a939d67e90783fbe0a8c"
+        }
+      ],
+      "bytes": 2219941
+    },
+    "decoder": {
+      "parts": [
+        {
+          "file": "decoder.onnx",
+          "bytes": 19599924,
+          "sha256": "cea1280c205ecdb9e9c14e51ada68560faaf4481bd0abbb4734e98902b3716b3"
+        }
+      ],
+      "bytes": 19599924
+    }
+  },
+  "normalize": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  }
+}
